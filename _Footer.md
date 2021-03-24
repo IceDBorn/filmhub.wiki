@@ -1,1 +1,1 @@
-**[Github](https://github.com/IceDBorn/aops-imdb) | [Trello](https://trello.com/b/1xEvzrhP/) | [Roles](https://github.com/IceDBorn/aops-imdb/wiki/Roles)**
+[Meetings Sheet](https://docs.google.com/spreadsheets/d/1FvJBSJml6KOuUFPyLBR0ZBktYHeTEgniC-6ytkrCEBM/edit?usp=sharing)
