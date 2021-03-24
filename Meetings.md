@@ -1,3 +1,5 @@
+[Meetings Sheet](https://docs.google.com/spreadsheets/d/1FvJBSJml6KOuUFPyLBR0ZBktYHeTEgniC-6ytkrCEBM/edit?usp=sharing)
+
 <u>1o meeting 8/3/2021<u>
 * Γνωριμία με την ομάδα
 * Δημιουργία Discord Server
