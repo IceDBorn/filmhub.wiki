@@ -7,4 +7,5 @@ Welcome to the wiki of the project!
 <li><a href="https://forms.gle/peZY4P3PHJ8T23Q2A">Ερωτηματολόγιο IMDB</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Mockup">Mockup Figma</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Wireframes">Wireframes</a></li>
+<li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Logo">Logo</a></li>
 </ul>
