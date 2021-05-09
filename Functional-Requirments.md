@@ -1,1 +1,1 @@
-* [Functional Requirments Sheet](https://docs.google.com/spreadsheets/d/11m0xe5IMZT4yz5tImk9Atv7AteEVn2h34X1HO0xEyrg/edit?usp=sharing)
+* [Functional Requirements Sheet](https://docs.google.com/spreadsheets/d/11m0xe5IMZT4yz5tImk9Atv7AteEVn2h34X1HO0xEyrg/edit?usp=sharing)
