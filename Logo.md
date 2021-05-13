@@ -1,1 +1,1 @@
-<p align:"center"><img src="https://raw.githubusercontent.com/IceDBorn/aops-imdb/main/Resources/logo.png"><p/>
+<p align="center"><img src="https://raw.githubusercontent.com/IceDBorn/aops-imdb/main/Resources/logo.png"><p/>
