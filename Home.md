@@ -1,3 +1,4 @@
+<p align="left"><img src="https://raw.githubusercontent.com/IceDBorn/aops-imdb/main/Resources/logo.png"><p/>
 Welcome to the wiki of the project!
 ### Menu
 <ul>
