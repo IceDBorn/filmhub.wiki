@@ -3,7 +3,7 @@ Welcome to the wiki of the project!
 ### Menu
 <ul>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Roles">Roles</a></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1FvJBSJml6KOuUFPyLBR0ZBktYHeTEgniC-6ytkrCEBM">Meetings</a></li>
+<li><a target="_blank" href="https://docs.google.com/spreadsheets/d/1FvJBSJml6KOuUFPyLBR0ZBktYHeTEgniC-6ytkrCEBM">Meetings</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Functional-Requirements">Functional Requirements</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Logo">Logo</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Erotimatologio">Ερωτηματολόγιο IMDB</a></li>
