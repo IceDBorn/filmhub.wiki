@@ -10,4 +10,6 @@
 
 <li><a href="https://github.com/IceDBorn/filmhub/tree/main/UX-UI/UX-process/methodology">Design Methodology</a></li>
 
+<li><a href="https://github.com/IceDBorn/filmhub/blob/main/UX-UI/style-guide/style-guide.pdf">Style Guide</a></li>
+
 
