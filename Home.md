@@ -5,8 +5,12 @@ Welcome to the wiki of the project!
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Roles">Roles</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Meetings">Meetings</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Functional-Requirements">Functional Requirements</a></li>
+<li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Logo">Logo</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Erotimatologio">Ερωτηματολόγιο IMDB</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Mockup">Mockup Figma</a></li>
 <li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Wireframes">Wireframes</a></li>
-<li><a href="https://github.com/IceDBorn/aops-imdb/wiki/Logo">Logo</a></li>
+<li><a href="https://github.com/IceDBorn/filmhub/wiki/UX-UI">UX UI</a></li>
+<li><a href="https://github.com/IceDBorn/filmhub/wiki/Testing">Testing</a></li>
+
+
 </ul>
